@@ -12,6 +12,7 @@
     extrude
     gallia
     hachoir
+    iottack
     mithril
     moria
     nrfutil
