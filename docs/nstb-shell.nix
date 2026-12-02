@@ -13,6 +13,7 @@ mkShell {
     adreaper
     afflib
     aflplusplus
+    agentic-radar
     agneyastra
     aiodnsbrute
     aircrack-ng
@@ -25,6 +26,7 @@ mkShell {
     androguard
     apk-info
     apkeep
+    apkscope
     apksigner
     apktool
     ares-rs
@@ -70,6 +72,7 @@ mkShell {
     cardpeek
     cargo-audit
     cariddi
+    cartography
     cassowary
     cdk-go
     cdncheck

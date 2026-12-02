@@ -286,6 +286,7 @@ Tool overview
 - [androguard](https://search.nixos.org/packages?channel=unstable&show=androguard&type=packages&query=androguard)
 - [apk-info](https://search.nixos.org/packages?channel=unstable&show=apk-info&type=packages&query=apk-info)
 - [apkeep](https://search.nixos.org/packages?channel=unstable&show=apkeep&type=packages&query=apkeep)
+- [apkscope](https://search.nixos.org/packages?channel=unstable&show=apkscope&type=packages&query=apkscope)
 - [apksigner](https://search.nixos.org/packages?channel=unstable&show=apksigner&type=packages&query=apksigner)
 - [apktool](https://search.nixos.org/packages?channel=unstable&show=apktool&type=packages&query=apktool)
 - [dex2jar](https://search.nixos.org/packages?channel=unstable&show=dex2jar&type=packages&query=dex2jar)
@@ -302,6 +303,7 @@ Tool overview
 
 # Cloud
 
+- [cartography](https://search.nixos.org/packages?channel=unstable&show=cartography&type=packages&query=cartography)
 - [cloud-nuke](https://search.nixos.org/packages?channel=unstable&show=cloud-nuke&type=packages&query=cloud-nuke)
 - [cloudfox](https://search.nixos.org/packages?channel=unstable&show=cloudfox&type=packages&query=cloudfox)
 - [ec2stepshell](https://search.nixos.org/packages?channel=unstable&show=ec2stepshell&type=packages&query=ec2stepshell)
@@ -535,6 +537,7 @@ Tool overview
 
 # Ai
 
+- [agentic-radar](https://search.nixos.org/packages?channel=unstable&show=agentic-radar&type=packages&query=agentic-radar)
 - [augustus-go](https://search.nixos.org/packages?channel=unstable&show=augustus-go&type=packages&query=augustus-go)
 - [julius-go](https://search.nixos.org/packages?channel=unstable&show=julius-go&type=packages&query=julius-go)
 
