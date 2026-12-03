@@ -1,10 +1,9 @@
 # Tools to work with cloud environments
 
-{ pkgs, ... }:
+{ pkgs, lib, ... }:
 
 {
   environment.systemPackages = with pkgs; [
-    cartography
     cloud-nuke
     cloudfox
     ec2stepshell
@@ -19,5 +18,8 @@
     poutine
     prowler
     yatas
+  ] ++ lib.optionals (builtins.hasAttr "cartography" pkgs && (builtins.tryEval pkgs.cartography).success) [
+    # cartography is currently only in nixpkgs master, not nixos-unstable.
+    cartography
   ];
 }

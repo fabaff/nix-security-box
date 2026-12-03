@@ -1,6 +1,6 @@
 # Various tools
 
-{ pkgs, ... }:
+{ pkgs, lib, ... }:
 
 {
   environment.systemPackages = with pkgs; [
@@ -25,6 +25,7 @@
     sr2t
     sttr
     troubadix
+  ] ++ lib.optionals (builtins.hasAttr "yardstick" pkgs && (builtins.tryEval pkgs.yardstick).success) [
     yardstick
   ];
 }

@@ -1,6 +1,6 @@
 # Tools to capture network traffic
 
-{ pkgs, ... }:
+{ pkgs, lib, ... }:
 
 {
   environment.systemPackages = with pkgs; [
@@ -8,7 +8,6 @@
     dhcpdump
     dnstop
     driftnet
-    dsniff
     fluere
     goreplay
     joincap
@@ -24,5 +23,8 @@
     # wireshark having both wireshark and wiresahr cli breaks as both provide libwiretap.so.16.0.9
     wireshark-cli
     zeek
+  ] ++ lib.optionals (builtins.hasAttr "dsniff" pkgs && (builtins.tryEval pkgs.dsniff).success) [
+    # dsniff was removed from nixpkgs as unmaintained and insecure.
+    dsniff
   ];
 }
