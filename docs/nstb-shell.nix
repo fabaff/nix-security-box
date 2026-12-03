@@ -13,6 +13,7 @@ mkShell {
     adreaper
     afflib
     aflplusplus
+    agentic-radar
     agneyastra
     aiodnsbrute
     aircrack-ng
@@ -23,7 +24,10 @@ mkShell {
     amass
     amoco
     androguard
+    apk-info
     apkeep
+    apkscope
+    apksigner
     apktool
     ares-rs
     arjun
@@ -34,6 +38,7 @@ mkShell {
     asphyxia
     atac
     atftp
+    augustus-go
     authoscope
     autobloody
     azurehound
@@ -66,6 +71,7 @@ mkShell {
     cardpeek
     cargo-audit
     cariddi
+    cartography
     cassowary
     cdk-go
     cdncheck
@@ -90,6 +96,7 @@ mkShell {
     chopchop
     chrony
     cifs-utils
+    ciphey
     cirrusgo
     clair
     clairvoyance
@@ -137,7 +144,6 @@ mkShell {
     dismember
     dive
     dnsenum
-    dnsmon-go
     dnsmonster
     dnspeep
     dnsrecon
@@ -203,6 +209,7 @@ mkShell {
     ghauri
     ghidra-bin
     ghost
+    ghosthound
     ghunt
     girsh
     git-secret
@@ -225,6 +232,7 @@ mkShell {
     graphqlmaker
     graphqlmap
     graphw00f
+    graudit
     grimoire
     grype
     gsan
@@ -259,6 +267,7 @@ mkShell {
     httptunnel
     httpx
     hurl
+    hvt
     iftop
     ike-scan
     ikebuster
@@ -280,6 +289,7 @@ mkShell {
     john
     joincap
     jsubfinder
+    julius-go
     jwhois
     jwt-cli
     jwt-hack
@@ -405,6 +415,7 @@ mkShell {
     packj
     pacu
     padre
+    paranoia
     parted
     payload-dumper-go
     peirates
@@ -460,6 +471,7 @@ mkShell {
     radare2
     rdap
     rdwatool
+    rdx
     reaverwps
     recon-ng
     recoverjpeg
@@ -532,7 +544,6 @@ mkShell {
     ssldump
     sslh
     sslscan
-    sslsplit
     sslstrip
     # stacs creates issue with pulling unallowed pydantic version for python314
     stave
@@ -644,6 +655,7 @@ mkShell {
     xsubfind3r
     yara
     yara-x
+    yardstick
     yatas
     yersinia
     zap

@@ -101,6 +101,7 @@ Tool overview
 - [sr2t](https://search.nixos.org/packages?channel=unstable&show=sr2t&type=packages&query=sr2t)
 - [sttr](https://search.nixos.org/packages?channel=unstable&show=sttr&type=packages&query=sttr)
 - [troubadix](https://search.nixos.org/packages?channel=unstable&show=troubadix&type=packages&query=troubadix)
+- [yardstick](https://search.nixos.org/packages?channel=unstable&show=yardstick&type=packages&query=yardstick)
 
 # Code
 
@@ -120,6 +121,7 @@ Tool overview
 - [gitls](https://search.nixos.org/packages?channel=unstable&show=gitls&type=packages&query=gitls)
 - [gitxray](https://search.nixos.org/packages?channel=unstable&show=gitxray&type=packages&query=gitxray)
 - [gokart](https://search.nixos.org/packages?channel=unstable&show=gokart&type=packages&query=gokart)
+- [graudit](https://search.nixos.org/packages?channel=unstable&show=graudit&type=packages&query=graudit)
 - [hexora](https://search.nixos.org/packages?channel=unstable&show=hexora&type=packages&query=hexora)
 - [kingfisher](https://search.nixos.org/packages?channel=unstable&show=kingfisher&type=packages&query=kingfisher)
 - [legitify](https://search.nixos.org/packages?channel=unstable&show=legitify&type=packages&query=legitify)
@@ -223,7 +225,8 @@ Tool overview
 - [hey](https://search.nixos.org/packages?channel=unstable&show=hey&type=packages&query=hey)
 - [http-server](https://search.nixos.org/packages?channel=unstable&show=http-server&type=packages&query=http-server)
 - [httpx](https://search.nixos.org/packages?channel=unstable&show=httpx&type=packages&query=httpx)
-- [hyperpotamus](https://search.nixos.org/packages?channel=unstable&show=hyperpotamus&type=packages&query=hyperpotamus)
+- [hvt](https://search.nixos.org/packages?channel=unstable&show=hvt&type=packages&query=hvt)
+- [nodePackages.hyperpotamus](https://search.nixos.org/packages?channel=unstable&show=nodePackages.hyperpotamus&type=packages&query=nodePackages.hyperpotamus)
 - [introspectre](https://search.nixos.org/packages?channel=unstable&show=introspectre&type=packages&query=introspectre)
 - [jaeles](https://search.nixos.org/packages?channel=unstable&show=jaeles&type=packages&query=jaeles)
 - [jsubfinder](https://search.nixos.org/packages?channel=unstable&show=jsubfinder&type=packages&query=jsubfinder)
@@ -280,7 +283,10 @@ Tool overview
 
 - [abootimg](https://search.nixos.org/packages?channel=unstable&show=abootimg&type=packages&query=abootimg)
 - [androguard](https://search.nixos.org/packages?channel=unstable&show=androguard&type=packages&query=androguard)
+- [apk-info](https://search.nixos.org/packages?channel=unstable&show=apk-info&type=packages&query=apk-info)
 - [apkeep](https://search.nixos.org/packages?channel=unstable&show=apkeep&type=packages&query=apkeep)
+- [apkscope](https://search.nixos.org/packages?channel=unstable&show=apkscope&type=packages&query=apkscope)
+- [apksigner](https://search.nixos.org/packages?channel=unstable&show=apksigner&type=packages&query=apksigner)
 - [apktool](https://search.nixos.org/packages?channel=unstable&show=apktool&type=packages&query=apktool)
 - [dex2jar](https://search.nixos.org/packages?channel=unstable&show=dex2jar&type=packages&query=dex2jar)
 - [genymotion](https://search.nixos.org/packages?channel=unstable&show=genymotion&type=packages&query=genymotion)
@@ -289,12 +295,14 @@ Tool overview
 - [morf](https://search.nixos.org/packages?channel=unstable&show=morf&type=packages&query=morf)
 - [otadump](https://search.nixos.org/packages?channel=unstable&show=otadump&type=packages&query=otadump)
 - [payload-dumper-go](https://search.nixos.org/packages?channel=unstable&show=payload-dumper-go&type=packages&query=payload-dumper-go)
+- [rdx](https://search.nixos.org/packages?channel=unstable&show=rdx&type=packages&query=rdx)
 - [scrcpy](https://search.nixos.org/packages?channel=unstable&show=scrcpy&type=packages&query=scrcpy)
 - [simg2img](https://search.nixos.org/packages?channel=unstable&show=simg2img&type=packages&query=simg2img)
 - [trueseeing](https://search.nixos.org/packages?channel=unstable&show=trueseeing&type=packages&query=trueseeing)
 
 # Cloud
 
+- [cartography](https://search.nixos.org/packages?channel=unstable&show=cartography&type=packages&query=cartography)
 - [cloud-nuke](https://search.nixos.org/packages?channel=unstable&show=cloud-nuke&type=packages&query=cloud-nuke)
 - [cloudfox](https://search.nixos.org/packages?channel=unstable&show=cloudfox&type=packages&query=cloudfox)
 - [ec2stepshell](https://search.nixos.org/packages?channel=unstable&show=ec2stepshell&type=packages&query=ec2stepshell)
@@ -456,6 +464,7 @@ Tool overview
 - [brutecraber](https://search.nixos.org/packages?channel=unstable&show=brutecraber&type=packages&query=brutecraber)
 - [bruteforce-luks](https://search.nixos.org/packages?channel=unstable&show=bruteforce-luks&type=packages&query=bruteforce-luks)
 - [cewl](https://search.nixos.org/packages?channel=unstable&show=cewl&type=packages&query=cewl)
+- [ciphey](https://search.nixos.org/packages?channel=unstable&show=ciphey&type=packages&query=ciphey)
 - [conpass](https://search.nixos.org/packages?channel=unstable&show=conpass&type=packages&query=conpass)
 - [crack-hash](https://search.nixos.org/packages?channel=unstable&show=crack-hash&type=packages&query=crack-hash)
 - [crunch](https://search.nixos.org/packages?channel=unstable&show=crunch&type=packages&query=crunch)
@@ -522,13 +531,18 @@ Tool overview
 - [redfang](https://search.nixos.org/packages?channel=unstable&show=redfang&type=packages&query=redfang)
 - [ubertooth](https://search.nixos.org/packages?channel=unstable&show=ubertooth&type=packages&query=ubertooth)
 
+# Ai
+
+- [agentic-radar](https://search.nixos.org/packages?channel=unstable&show=agentic-radar&type=packages&query=agentic-radar)
+- [augustus-go](https://search.nixos.org/packages?channel=unstable&show=augustus-go&type=packages&query=augustus-go)
+- [julius-go](https://search.nixos.org/packages?channel=unstable&show=julius-go&type=packages&query=julius-go)
+
 # Tls
 
 - [cero](https://search.nixos.org/packages?channel=unstable&show=cero&type=packages&query=cero)
 - [gsan](https://search.nixos.org/packages?channel=unstable&show=gsan&type=packages&query=gsan)
 - [sslscan](https://search.nixos.org/packages?channel=unstable&show=sslscan&type=packages&query=sslscan)
 - [ssldump](https://search.nixos.org/packages?channel=unstable&show=ssldump&type=packages&query=ssldump)
-- [sslsplit](https://search.nixos.org/packages?channel=unstable&show=sslsplit&type=packages&query=sslsplit)
 - [sslstrip](https://search.nixos.org/packages?channel=unstable&show=sslstrip&type=packages&query=sslstrip)
 - [testssl](https://search.nixos.org/packages?channel=unstable&show=testssl&type=packages&query=testssl)
 - [tlsinfo](https://search.nixos.org/packages?channel=unstable&show=tlsinfo&type=packages&query=tlsinfo)
@@ -610,7 +624,6 @@ Tool overview
 - [amass](https://search.nixos.org/packages?channel=unstable&show=amass&type=packages&query=amass)
 - [bind](https://search.nixos.org/packages?channel=unstable&show=bind&type=packages&query=bind)
 - [dnsenum](https://search.nixos.org/packages?channel=unstable&show=dnsenum&type=packages&query=dnsenum)
-- [dnsmon-go](https://search.nixos.org/packages?channel=unstable&show=dnsmon-go&type=packages&query=dnsmon-go)
 - [dnsmonster](https://search.nixos.org/packages?channel=unstable&show=dnsmonster&type=packages&query=dnsmonster)
 - [dnsrecon](https://search.nixos.org/packages?channel=unstable&show=dnsrecon&type=packages&query=dnsrecon)
 - [dnstake](https://search.nixos.org/packages?channel=unstable&show=dnstake&type=packages&query=dnstake)
@@ -650,6 +663,7 @@ Tool overview
 - [enum4linux-ng](https://search.nixos.org/packages?channel=unstable&show=enum4linux-ng&type=packages&query=enum4linux-ng)
 - [erosmb](https://search.nixos.org/packages?channel=unstable&show=erosmb&type=packages&query=erosmb)
 - [evil-winrm-py](https://search.nixos.org/packages?channel=unstable&show=evil-winrm-py&type=packages&query=evil-winrm-py)
+- [ghosthound](https://search.nixos.org/packages?channel=unstable&show=ghosthound&type=packages&query=ghosthound)
 - [go365](https://search.nixos.org/packages?channel=unstable&show=go365&type=packages&query=go365)
 - [gomapenum](https://search.nixos.org/packages?channel=unstable&show=gomapenum&type=packages&query=gomapenum)
 - [kerbrute](https://search.nixos.org/packages?channel=unstable&show=kerbrute&type=packages&query=kerbrute)
@@ -735,6 +749,7 @@ Tool overview
 - [imhex](https://search.nixos.org/packages?channel=unstable&show=imhex&type=packages&query=imhex)
 - [ioc-scan](https://search.nixos.org/packages?channel=unstable&show=ioc-scan&type=packages&query=ioc-scan)
 - [malwoverview](https://search.nixos.org/packages?channel=unstable&show=malwoverview&type=packages&query=malwoverview)
+- [paranoia](https://search.nixos.org/packages?channel=unstable&show=paranoia&type=packages&query=paranoia)
 - [pev](https://search.nixos.org/packages?channel=unstable&show=pev&type=packages&query=pev)
 - [python314Packages.binwalk](https://search.nixos.org/packages?channel=unstable&show=python314Packages.binwalk&type=packages&query=python314Packages.binwalk)
 - [python314Packages.malduck](https://search.nixos.org/packages?channel=unstable&show=python314Packages.malduck&type=packages&query=python314Packages.malduck)

@@ -12,6 +12,7 @@ adidnsdump
 adreaper
 afflib
 aflplusplus
+agentic-radar
 agneyastra
 aiodnsbrute
 aircrack-ng
@@ -22,7 +23,10 @@ ali
 amass
 amoco
 androguard
+apk-info
 apkeep
+apkscope
+apksigner
 apktool
 ares-rs
 arjun
@@ -33,6 +37,7 @@ arpoison
 asphyxia
 atac
 atftp
+augustus-go
 authoscope
 autobloody
 azurehound
@@ -65,6 +70,7 @@ capa
 cardpeek
 cargo-audit
 cariddi
+cartography
 cassowary
 cdk-go
 cdncheck
@@ -89,6 +95,7 @@ chisel
 chopchop
 chrony
 cifs-utils
+ciphey
 cirrusgo
 clair
 clairvoyance
@@ -136,7 +143,6 @@ dismap
 dismember
 dive
 dnsenum
-dnsmon-go
 dnsmonster
 dnspeep
 dnsrecon
@@ -202,6 +208,7 @@ genzai
 ghauri
 ghidra-bin
 ghost
+ghosthound
 ghunt
 girsh
 git-secret
@@ -224,6 +231,7 @@ graphpython
 graphqlmaker
 graphqlmap
 graphw00f
+graudit
 grimoire
 grype
 gsan
@@ -258,6 +266,7 @@ httpie
 httptunnel
 httpx
 hurl
+hvt
 iftop
 ike-scan
 ikebuster
@@ -279,6 +288,7 @@ jaeles
 john
 joincap
 jsubfinder
+julius-go
 jwhois
 jwt-cli
 jwt-hack
@@ -404,6 +414,7 @@ packetry
 packj
 pacu
 padre
+paranoia
 parted
 payload-dumper-go
 peirates
@@ -459,6 +470,7 @@ radamsa
 radare2
 rdap
 rdwatool
+rdx
 reaverwps
 recon-ng
 recoverjpeg
@@ -531,7 +543,6 @@ sshuttle
 ssldump
 sslh
 sslscan
-sslsplit
 sslstrip
 # stacs creates issue with pulling unallowed pydantic version for python314
 stave
@@ -643,6 +654,7 @@ xsstrike
 xsubfind3r
 yara
 yara-x
+yardstick
 yatas
 yersinia
 zap
