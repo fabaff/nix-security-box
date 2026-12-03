@@ -10,13 +10,17 @@ from mdutils.mdutils import MdUtils
 
 URL = "https://search.nixos.org/packages?channel=unstable&show={tool}&type=packages&query={tool}"
 
+# Files in the repository root that are not tool categories.
+NON_CATEGORY_FILES = {"flake.nix"}
+
 
 def collect_files():
     """Collect all files aka categories."""
     pkgs_files = []
 
     for file in glob.glob("*.nix"):
-        pkgs_files.append(file)
+        if file not in NON_CATEGORY_FILES:
+            pkgs_files.append(file)
 
     return pkgs_files
 
