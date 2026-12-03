@@ -40,7 +40,8 @@
     hey
     http-server
     httpx
-    hyperpotamus
+    hvt
+    nodePackages.hyperpotamus
     introspectre
     jaeles
     jsubfinder

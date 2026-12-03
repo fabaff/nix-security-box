@@ -4,6 +4,7 @@
 
 {
   environment.systemPackages = with pkgs; [
+    cartography
     cloud-nuke
     cloudfox
     ec2stepshell
