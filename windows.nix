@@ -15,6 +15,7 @@
     certipy
     certsync
     coercer
+    diego
     donpapi
     enum4linux
     enum4linux-ng
