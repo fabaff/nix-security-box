@@ -57,6 +57,7 @@
     nomore403
     ntlmrecon
     offat
+    open-suite
     photon
     plecost
     scraper
