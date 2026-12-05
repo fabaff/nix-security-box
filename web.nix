@@ -37,6 +37,7 @@
     graphw00f
     h2spec
     hakrawler
+    hhc
     python3Packages.hakuin
     hey
     http-server
