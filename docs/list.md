@@ -139,6 +139,7 @@ deepsecrets
 detect-secrets
 dex2jar
 dhcpdump
+diego
 dirstalk
 dislocker
 dismap
@@ -256,6 +257,7 @@ hekatomb
 hexora
 hey
 hfinger
+hhc
 hivex
 holehe
 honeytrap
@@ -281,6 +283,7 @@ ioc-scan
 ioccheck
 iodine
 iotop
+iottack
 ipcalc
 iperf2
 iproute
