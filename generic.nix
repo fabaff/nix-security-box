@@ -29,7 +29,7 @@
     pwgen
     ronin
     spyre
-    utillinux
+    util-linux
     wget
     xh
     xnldorker
