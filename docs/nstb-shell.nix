@@ -49,6 +49,7 @@ mkShell {
     betterleaks
     bind
     bingrep
+    binwalk
     bloodhound-py
     bluewalker
     bluez
@@ -58,7 +59,6 @@ mkShell {
     bore-cli
     braa
     brakeman
-    breads-ad
     brutecraber
     bruteforce-luks
     btop
@@ -94,7 +94,6 @@ mkShell {
     checksec
     chipsec
     chisel
-    chkrootkit
     chopchop
     chrony
     cifs-utils
@@ -159,12 +158,10 @@ mkShell {
     dockle
     domain-check
     donpapi
-    dontgo403
     doona
     dorkscout
     driftnet
     drill
-    dsniff
     easyeasm
     ec2stepshell
     embedxpl
@@ -272,6 +269,7 @@ mkShell {
     httpx
     hurl
     hvt
+    hyperpotamus
     iftop
     ike-scan
     ikebuster
@@ -281,13 +279,11 @@ mkShell {
     introspectre
     inxi
     ioc-scan
-    ioccheck
     iodine
     iotop
     iottack
     ipcalc
     iperf2
-    iproute
     iproute2
     ipscan
     iputils
@@ -389,7 +385,6 @@ mkShell {
     nload
     nmap
     nmap-formatter
-    nodePackages.hyperpotamus
     nomore403
     noseyparker
     nosqli
@@ -450,24 +445,20 @@ mkShell {
     putty
     pwgen
     pwnat
-    pwndbg
     pwntools
     pysqlrecon
     python3Packages.angr
     python3Packages.angrop
-    python3Packages.binwalk
     python3Packages.bleak
-    python3Packages.can
     python3Packages.emv
     python3Packages.hakuin
     python3Packages.karton-core
     python3Packages.lsassy
     python3Packages.malduck
-    python3Packages.patator
     python3Packages.pyi2cflash
     python3Packages.pypykatz
     python3Packages.pyspiflash
-    python3Packages.pytenable
+    python3Packages.python-can
     python3Packages.r2pipe
     python3Packages.safety
     python3Packages.scalib
@@ -478,7 +469,6 @@ mkShell {
     raccoon-scanner
     radamsa
     radare2
-    radare2-cutter
     rdap
     rdwatool
     rdx
@@ -555,7 +545,6 @@ mkShell {
     sslh
     sslscan
     sslstrip
-    stacs
     stave
     stegseek
     step-cli
@@ -589,7 +578,7 @@ mkShell {
     theharvester
     tldfinder
     tldx
-    tlsanalyser
+    tlsanalyzer
     tlsinfo
     tlsx
     tmux
@@ -611,13 +600,12 @@ mkShell {
     unblob
     uncover
     unicorn
-    unicorn-emu
     unrar
     unzip
     urlfinder
     urlhunter
     urx
-    utillinux
+    util-linux
     varunastra
     vegeta
     volatility3
