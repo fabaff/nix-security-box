@@ -5,7 +5,7 @@
 {
   environment.systemPackages = with pkgs; [
     cantoolz
-    chipsec
+    # chipsec currently broken
     cmospwd
     embedxpl
     esptool
