@@ -19,7 +19,6 @@
     hurl
     inetutils
     inxi
-    ioccheck
     iproute2
     iw
     lynx
