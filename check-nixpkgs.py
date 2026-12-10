@@ -204,6 +204,7 @@ def report(checked: list[Tool], show_all: bool, con: Console) -> None:
 
     con.print(
         f"\n[bold red]Active Tools NOT in Nixpkgs ({len(active_miss)})[/bold red]\n"
+        "Referenced in .nix files but not found in Nixpkgs, often only available on unstable.\n"
     )
     _make_table(
         ["Tool", "Category"],
