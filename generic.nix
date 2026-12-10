@@ -19,7 +19,6 @@
     hurl
     inetutils
     inxi
-    iproute
     iproute2
     iw
     lynx
