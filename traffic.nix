@@ -8,7 +8,6 @@
     dhcpdump
     dnstop
     driftnet
-    dsniff
     fluere
     goreplay
     joincap
