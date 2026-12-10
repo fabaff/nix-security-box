@@ -23,7 +23,6 @@
     dismap
     # dirsearch currently broken
     dirstalk
-    dontgo403
     forbidden
     galer
     gau
